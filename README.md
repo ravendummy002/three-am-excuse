@@ -12,7 +12,7 @@ One line excusing a late arrival, blamed on a 3 AM negotiation with the ceiling 
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (131 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (128 characters, one line, deterministic).
 
 ---
 
